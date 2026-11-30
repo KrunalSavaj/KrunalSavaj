@@ -89,10 +89,6 @@ ship is **well-structured, scalable and quick to load**.
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrunalSavaj&layout=compact&hide_border=true&bg_color=12100D&title_color=FFC15E&text_color=E6DCCB&langs_count=8" alt="Most used languages" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KrunalSavaj&bg_color=12100D&color=B9AE9C&line=FF6A3D&point=FFC15E&area=true&area_color=FF6A3D&hide_border=true&custom_title=Commit%20heat" alt="Contribution graph" />
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KrunalSavaj/KrunalSavaj/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KrunalSavaj/KrunalSavaj/output/snake-light.svg" />
