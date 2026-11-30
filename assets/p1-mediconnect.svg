@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="210" viewBox="0 0 580 210" role="img" aria-label="MediConnect — HEALTHCARE">
+  <defs><style>
+    .mono{font-family:'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace}
+    .serif{font-family:Georgia,'Times New Roman',serif}
+    .sans{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
+    .arrow{animation:nudge 2.4s ease-in-out infinite}
+    @keyframes nudge{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-3px)}}
+  </style></defs>
+  <rect width="580" height="210" rx="18" fill="#12100D"/>
+  <rect x="0.5" y="0.5" width="579" height="209" rx="17.5" fill="none" stroke="#2E2822"/>
+  <rect x="0" y="24" width="4" height="56" rx="2" fill="#7BE0B5"/>
+  <text x="28" y="44" class="mono" font-size="12" fill="#7BE0B5">01 / HEALTHCARE</text>
+  <text x="28" y="82" class="serif" font-size="30" font-weight="700" fill="#F3EADB">MediConnect</text>
+  <text x="28" y="114" class="sans" font-size="14.5" fill="#B9AE9C">Doctors treat patients efficiently while patients</text>
+  <text x="28" y="136" class="sans" font-size="14.5" fill="#B9AE9C">book appointments in a few taps. Fully responsive.</text>
+  <text x="28" y="182" class="mono" font-size="12.5" fill="#8C8273">react · responsive ui · appointments</text>
+  <g class="arrow"><circle cx="536" cy="46" r="20" fill="#1C1814" stroke="#3A322A"/>
+  <path d="M529 53 L543 39 M533 39 H543 V49" stroke="#7BE0B5" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
